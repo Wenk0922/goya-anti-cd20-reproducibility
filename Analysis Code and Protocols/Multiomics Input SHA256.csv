@@ -1,0 +1,5 @@
+File,Size_Bytes,SHA256,Source_URL
+data\raw\chapuy_cbioportal\DLBCL_significant_event_matrix.txt,102801,9aa7902c3a031d39d2148aba75ceefd862f6ea5662d137fc2904a477e5dd77c0,https://raw.githubusercontent.com/broadinstitute/DLBCL_Nat_Med_April_2018/master/consensus_clustering/input_data/DLBCL_significant_event_matrix.txt
+data\raw\GSE98588_series_matrix.txt.gz,10404795,16c3b6bebd9f84ed634943b69de584c2328f1dacc75403238f88f208e56f143b,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE98nnn/GSE98588/matrix/GSE98588_series_matrix.txt.gz
+data\raw\GSE182434_cell_annotation.txt.gz,178166,150bf7fec6a21d144f27d18e130731a15c12e5202ad604d7086b75d0a2776745,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE182nnn/GSE182434/suppl/GSE182434_cell_annotation.txt.gz
+data\raw\GSE182434_raw_count_matrix.txt.gz,58754431,cb25f5777fcaf7990a3226d16a57733373de80c8ca5915f9ef575fd3ba539c44,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE182nnn/GSE182434/suppl/GSE182434_raw_count_matrix.txt.gz

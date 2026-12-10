@@ -1,0 +1,13 @@
+File,Size_Bytes,SHA256,Source_URL
+data/raw/GSE125966_series_matrix.txt.gz,23409,c30733688ea3d8c379c88756298b7b28d18ead2f0ecbbd5d6bcdb38b4ec71a99,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE125nnn/GSE125966/matrix/GSE125966_series_matrix.txt.gz
+data/raw/GSE125966_GOYA_stranded_log2CPM.csv.gz,92416946,81ecd6d7ae59c205ac9779f9f7e2aaf4dddfb57be471adfaf62e0fc4491439b3,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE125nnn/GSE125966/suppl/GSE125966_GOYA_stranded_log2CPM.csv.gz
+data/raw/GSE181063_series_matrix.txt.gz,103934629,17f7b6701d07d6682f6d687f0c790441eefee7ed51dc3d416c4df62abe76060e,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE181nnn/GSE181063/matrix/GSE181063_series_matrix.txt.gz
+data/raw/GSE10846_series_matrix.txt.gz,50456690,86f6d450da70f3a47f7072431690748efbd5c99635c3afd36cf0bb44945ffda6,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE10nnn/GSE10846/matrix/GSE10846_series_matrix.txt.gz
+data/raw/GSE87371_series_matrix.txt.gz,66283526,12330652010ed90c56abaa0c27853a8da6fd34a6986f70a194a7813082e929d8,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE87nnn/GSE87371/matrix/GSE87371_series_matrix.txt.gz
+data/raw/GPL570_table.txt,79501528,ebb6df22d8e0b00a5029151329e5ba37f4dbad54a1866c7469b22b2c9dd3394b,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL570&targ=self&form=text&view=data
+data/raw/GPL14951_table.txt,61748204,c04d2950c404c8124ba971114697f8c2c1b9f658c7e71e45ca237559f76a5906,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL14951&targ=self&form=text&view=data
+data/raw/Homo_sapiens.gene_info.gz,5181449,e78a04f323b2cc07b8fd6cfca07de52852416e2376d879d337bb3ea7f936eae5,https://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz
+data/external_signatures/PRPS_DHITsig.rda,2317,d402b5ef53e75abf5c9c2278f841e5105f17d422059161ad4b4f1de1b54ee941,https://raw.githubusercontent.com/ajiangsfu/PRPS/master/inst/extdata/DHITsig.rda
+data/external_signatures/PRPS_DHITsigENSG.rda,1478,ed8f7aebcba279b61e7a68ce2b044daed8cafc258d7ff9c3a826c48f2fb1e668,https://raw.githubusercontent.com/ajiangsfu/PRPS/master/inst/extdata/DHITsigENSG.rda
+data/external_signatures/tidyestimate_gene_sets.rda,1283,5d058439aed4f074b49d623c5bc4ebfbaceab79766249dd87f280c62d1c0469a,https://raw.githubusercontent.com/kaiaragaki/tidyestimate/main/data/gene_sets.rda
+data/external_signatures/tidyestimate_common_genes.rda,193398,f09453b2f12808b0dad73847390593cfee31142eb7490aa81e9d59aa0cba2ff3,https://raw.githubusercontent.com/kaiaragaki/tidyestimate/main/data/common_genes.rda
