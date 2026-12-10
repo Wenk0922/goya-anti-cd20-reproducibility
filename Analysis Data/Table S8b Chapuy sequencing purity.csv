@@ -1,0 +1,6 @@
+Metric,N,Stat,CI95,Spearman_rho,P_TwoSided,R2_Variance_Explained_%
+WES_ABSOLUTE_Purity vs Official_ESTIMATE_Purity_Affy,55,0.572,0.361 to 0.727,0.573,5.171914939737794e-06,32.7
+WES_ABSOLUTE_Purity vs Official_ESTIMATE_RelPurity_z,55,0.566,0.354 to 0.723,0.573,6.633894311296309e-06,32.1
+WES_ABSOLUTE_Purity vs RNA_Axis1,55,-0.627,-0.765 to -0.434,-0.612,2.966668311596978e-07,39.4
+DNA_CD58_Loss vs WES_ABSOLUTE_Purity (MW),55,0.037,,,0.6611,
+DNA_CD58_Loss (n=26) vs RNA_Axis1 (All Paired n=137),137,-0.001,-0.412 to 0.442,,0.9584,

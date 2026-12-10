@@ -1,0 +1,5 @@
+Model,N,Events,Harrell_C_FullFU,Delta_C,LRT_Chi2_vs_Base,LRT_df,LRT_P_vs_Base
+Clinical_Base (IPI+Age+MHG+ABC),606,253,0.7177,0,0,0,
++ CD58 Alone,606,253,0.7183,0.0006,1.318,1,0.2509
++ Dual-Axis (Axis1 + CD58),606,253,0.721,0.0034,4.506,2,0.10506
++ 4-Feature Exploratory Panel (+GCB-LZ + CD20/FCGR2B),606,253,0.7389,0.0212,29.226,4,1e-05

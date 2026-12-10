@@ -1,0 +1,37 @@
+Model,Model specification,Endpoint,N,Events,Penalizer,Interaction HR,"95% CI, lower","95% CI, upper",Interaction P
+M0_Unadjusted_QC552,Unadjusted,PFS,552,151,0,0.555,0.401,0.769,0.00040009429573551917
+M0_Unadjusted_QC552,Unadjusted,OS,552,99,0,0.461,0.308,0.689,0.00016426627472341265
+M1_Primary_QC552,"Primary model (IPI, cell of origin and planned cycles)",PFS,552,151,0.001,0.504,0.363,0.699,4.123014172068351e-05
+M1_Primary_QC552,"Primary model (IPI, cell of origin and planned cycles)",OS,552,99,0.001,0.417,0.279,0.624,2.0804359676489407e-05
+M1_Unpenalized_QC552,Primary model without penalization,PFS,552,151,0,0.499,0.359,0.694,3.6573735008667486e-05
+M1_Unpenalized_QC552,Primary model without penalization,OS,552,99,0,0.409,0.272,0.615,1.7509181547261654e-05
+M1b_TrialStrata_QC552,Primary model with geographic region,PFS,552,151,0.001,0.509,0.368,0.705,4.932244298336643e-05
+M1b_TrialStrata_QC552,Primary model with geographic region,OS,552,99,0.001,0.428,0.287,0.639,3.2899964679903746e-05
+M1b2_Stratified_Reg_IPI_Cyc,"Stratified by region, IPI and planned cycles",PFS,552,151,0,0.484,0.339,0.691,6.613634518600689e-05
+M1b2_Stratified_Reg_IPI_Cyc,"Stratified by region, IPI and planned cycles",OS,552,99,0,0.392,0.252,0.609,3.19176908563432e-05
+M1c_TrueCompleteCOO_QC538,Complete cell of origin after primary QC,PFS,538,147,0.001,0.503,0.361,0.7,4.565759512432099e-05
+M1c_TrueCompleteCOO_QC538,Complete cell of origin after primary QC,OS,538,96,0.001,0.41,0.273,0.616,1.7918422010478294e-05
+M1d_StrictQC_N548,Stricter expression QC (≤50% of features at assay floor),PFS,548,148,0.001,0.505,0.363,0.702,4.9694773577826e-05
+M1d_StrictQC_N548,Stricter expression QC (≤50% of features at assay floor),OS,548,96,0.001,0.415,0.276,0.623,2.3099505146594036e-05
+M1e_FullGEO_N553,All 553 GEO profiles,PFS,553,152,0.001,0.499,0.37,0.674,5.702505034647617e-06
+M1e_FullGEO_N553,All 553 GEO profiles,OS,553,100,0.001,0.41,0.288,0.584,7.855275597879185e-07
+M1f_FullGEO_TrueCompleteCOO_N538,All GEO profiles with complete cell of origin,PFS,538,147,0.001,0.488,0.345,0.69,4.8541965684407597e-05
+M1f_FullGEO_TrueCompleteCOO_N538,All GEO profiles with complete cell of origin,OS,538,96,0.001,0.394,0.257,0.604,1.9768467653003285e-05
+ST1a_Adj_FCGR2B_x_Tx,Adjusted for FCGR2B × treatment,PFS,552,151,0.001,0.55,0.392,0.77,0.0005114210118130889
+ST1a_Adj_FCGR2B_x_Tx,Adjusted for FCGR2B × treatment,OS,552,99,0.001,0.445,0.294,0.674,0.00012919155427809672
+ST1b_Adj_MacroADCP_Cont_x_Tx,Adjusted for continuous macrophage ADCP × treatment,PFS,552,151,0.001,0.536,0.375,0.765,0.0005908922662604549
+ST1b_Adj_MacroADCP_Cont_x_Tx,Adjusted for continuous macrophage ADCP × treatment,OS,552,99,0.001,0.442,0.289,0.675,0.00016186029619920847
+ST1b2_Adj_MacroADCP_LowTert_x_Tx,Adjusted for low-tertile macrophage ADCP × treatment,PFS,552,151,0.001,0.537,0.382,0.754,0.00032589457985390217
+ST1b2_Adj_MacroADCP_LowTert_x_Tx,Adjusted for low-tertile macrophage ADCP × treatment,OS,552,99,0.001,0.454,0.3,0.686,0.00017516068552946276
+ST1c_Adj_ALL_Targets,Adjusted for four candidate marker interactions,PFS,552,151,0.001,0.564,0.39,0.816,0.002346386322782056
+ST1c_Adj_ALL_Targets,Adjusted for four candidate marker interactions,OS,552,99,0.001,0.488,0.316,0.754,0.001226803908876198
+ST2_Adj_Official_ESTIMATE_ssGSEA_x_Tx,Adjusted for ESTIMATE score × treatment,PFS,552,151,0.001,0.546,0.384,0.775,0.0007228065057615391
+ST2_Adj_Official_ESTIMATE_ssGSEA_x_Tx,Adjusted for ESTIMATE score × treatment,OS,552,99,0.001,0.482,0.317,0.734,0.0006755827740640169
+ST2b_Adj_ESTIMATE_ssGSEA_and_FCGR2B,Adjusted for ESTIMATE and FCGR2B interactions,PFS,552,151,0.001,0.577,0.402,0.826,0.00268052664878398
+ST2b_Adj_ESTIMATE_ssGSEA_and_FCGR2B,Adjusted for ESTIMATE and FCGR2B interactions,OS,552,99,0.001,0.504,0.328,0.774,0.0017676255666153142
+ST3a_Adj_Ennishi104_WeightedScore_x_Tx,Adjusted for Ennishi-weighted score × treatment,PFS,552,151,0.001,0.509,0.365,0.709,6.462205235204434e-05
+ST3a_Adj_Ennishi104_WeightedScore_x_Tx,Adjusted for Ennishi-weighted score × treatment,OS,552,99,0.001,0.428,0.284,0.643,4.594124603836141e-05
+ST3b_Sub_Ennishi104_WeightedScore_plus_CD58,Axis 1 replaced by inverted Ennishi-weighted score,PFS,552,151,0.001,0.709,0.523,0.96,0.026063206633467784
+ST3b_Sub_Ennishi104_WeightedScore_plus_CD58,Axis 1 replaced by inverted Ennishi-weighted score,OS,552,99,0.001,0.607,0.426,0.866,0.005916300510040691
+ST3c_Sub_AltPublishedModules_plus_CD58,Alternative effector and proliferation modules,PFS,552,151,0.001,0.524,0.381,0.723,7.923628488018658e-05
+ST3c_Sub_AltPublishedModules_plus_CD58,Alternative effector and proliferation modules,OS,552,99,0.001,0.423,0.286,0.624,1.4832794603122927e-05

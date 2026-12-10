@@ -1,0 +1,5 @@
+Cohort_Set,Endpoint,N,N_Boot_Requested,N_Boot_Converged,N_Boot_Failed,Median_HR,CI95_Lo,CI95_Hi,Pct_HR_lt_1
+QC552_Primary,PFS,552,1000,1000,0,0.497,0.358,0.696,100
+QC552_Primary,OS,552,1000,1000,0,0.412,0.276,0.596,100
+Full553_Sensitivity,PFS,553,1000,1000,0,0.492,0.359,0.677,100
+Full553_Sensitivity,OS,553,1000,1000,0,0.4,0.267,0.588,100

@@ -1,0 +1,9 @@
+Scope,Cohort,Modeled_N,OS_Events,Covariates,HR,CI95_Low,CI95_High,P_Value,RE_Weight_4Cohort_%,RE_Weight_LeaveGOYA_%,I2_%
+Cohort_Level,HMRN,606,253,ipi_score+is_ABC,0.896,0.803,1,0.04918,64,75.7,
+Cohort_Level,GOYA_R,271,46,ipi_ord+is_ABC+is_Unclass+is_COO_miss,0.722,0.556,0.938,0.01456,12.7,,
+Cohort_Level,LLMPP_R,232,59,age+is_ABC,0.8,0.627,1.021,0.0735,14.5,15.3,
+Cohort_Level,LYSA_R,122,43,ipi_score+is_ABC,0.97,0.707,1.332,0.85297,8.8,9.1,
+Leave_GOYA_Out_External_3Cohort_RE (DL),External 3-Cohort Meta (DL RE),960,355,Cohort-specific IPI/Age + COO,0.887,0.806,0.976,0.01366,,100,0
+Leave_GOYA_Out_External_3Cohort_HKSJ,External 3-Cohort Meta (HKSJ Small-K),960,355,Small-K t-dist HKSJ sensitivity,0.887,0.719,1.094,0.13252,,100,0
+"Full_4Cohort_Pooled_RE (DL, incl. GOYA-R)",All 4-Cohort Pooled (DL RE),1231,401,Includes discovery GOYA-R arm,0.863,0.785,0.949,0.00235,100,,4.1
+Full_4Cohort_Pooled_HKSJ,All 4-Cohort Pooled (HKSJ Small-K),1231,401,Small-K t-dist HKSJ sensitivity,0.863,0.74,1.007,0.05579,100,,4.1

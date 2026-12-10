@@ -1,0 +1,7 @@
+LYSA_Comparison,Endpoint,N,Events,Cont_Sdual_x_Regimen_HR,CI95_Lo,CI95_Hi,P_Interaction
+All R-ACVBP-based (n=82) vs R-CHOP-like (n=122),PFS,204,67,1.156,0.642,2.081,0.6299
+All R-ACVBP-based (n=82) vs R-CHOP-like (n=122),OS,204,52,2.023,0.871,4.698,0.1013
+Excl R-Mini-CHOP21: R-ACVBP-based (n=82) vs R-CHOP21/14 (n=109),PFS,191,61,1.171,0.647,2.12,0.6016
+Excl R-Mini-CHOP21: R-ACVBP-based (n=82) vs R-CHOP21/14 (n=109),OS,191,47,1.994,0.856,4.645,0.1095
+Primary Conso Only: R-ACVBP+Conso (n=71) vs R-CHOP21/14 (n=109),PFS,180,57,1.217,0.638,2.322,0.5508
+Primary Conso Only: R-ACVBP+Conso (n=71) vs R-CHOP21/14 (n=109),OS,180,45,2.289,0.855,6.125,0.0993

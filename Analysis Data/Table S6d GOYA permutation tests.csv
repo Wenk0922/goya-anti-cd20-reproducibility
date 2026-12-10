@@ -1,0 +1,9 @@
+Cohort_Set,Strata_Definition,Permuted_Variable,Endpoint,N,Observed_HR_Inter,Observed_Abs_Z,N_Permutations,Resolution_Floor,Empirical_Perm_P
+QC552_Primary,TrialStrata_IPI_Cycles_Region,Treatment_Arm_Within_Strata,PFS,552,0.504,4.1,1000,0.000999,0.003
+QC552_Primary,TrialStrata_IPI_Cycles_Region,Treatment_Arm_Within_Strata,OS,552,0.417,4.256,1000,0.000999,0.001
+QC552_Primary,IPI_x_COO,Treatment_Arm_Within_Strata,PFS,552,0.504,4.1,1000,0.000999,0.001
+QC552_Primary,IPI_x_COO,Treatment_Arm_Within_Strata,OS,552,0.417,4.256,1000,0.000999,0.001
+Full553_Sensitivity,TrialStrata_IPI_Cycles_Region,Treatment_Arm_Within_Strata,PFS,553,0.499,4.537,1000,0.000999,0.001
+Full553_Sensitivity,TrialStrata_IPI_Cycles_Region,Treatment_Arm_Within_Strata,OS,553,0.41,4.939,1000,0.000999,0.001
+Full553_Sensitivity,IPI_x_COO,Treatment_Arm_Within_Strata,PFS,553,0.499,4.537,1000,0.000999,0.001
+Full553_Sensitivity,IPI_x_COO,Treatment_Arm_Within_Strata,OS,553,0.41,4.939,1000,0.000999,0.001

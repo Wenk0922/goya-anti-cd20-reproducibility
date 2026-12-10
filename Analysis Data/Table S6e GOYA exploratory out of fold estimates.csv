@@ -1,0 +1,3 @@
+Cohort_Set,Rule_Type,Endpoint,N_Discordant_vs_FixedRule,N_Concordant,Ev_Concordant,N_Discordant,Ev_Discordant,Adj_HR_Conc_vs_Opposite,CI95_Lo,CI95_Hi,P_Adj_Conc_vs_Opposite,P_LogRank,Rate3yr_Conc_%,Rate3yr_Opposite_%,RMST36_Conc_mo,RMST36_Opposite_mo
+QC552_Primary,Exploratory_10Fold_OOF_Fitted_Binary_Model,PFS,225,253,53,299,98,0.53,0.379,0.743,0.00022,0.00081,77,66.2,30.77,27.63
+QC552_Primary,Exploratory_10Fold_OOF_Fitted_Binary_Model,OS,188,256,33,296,66,0.484,0.318,0.736,0.0007,0.00429,86.8,78.8,32.92,30.69

@@ -1,0 +1,2 @@
+Cohort,N_Total,AUC_negSdual_Separating_RCHOP_vs_CHOP,Tier1_RCHOP_vs_CHOP,Tier2_RCHOP_vs_CHOP,Tier3_RCHOP_vs_CHOP,Cont_Interaction_HR,Cont_Interaction_CI95,Cont_Interaction_P,Tier_2df_LRT_P,Conclusion
+"LLMPP (GSE10846, Historical CHOP vs R-CHOP)",412,0.81,15 vs 84,130 vs 84,87 vs 12,1.159,0.774-1.734,0.4738,0.6032,Severe era/batch separation (AUC=0.810); NOT valid for treatment-interaction validation; R-CHOP arm retained only in external CD58 OS meta-analysis.

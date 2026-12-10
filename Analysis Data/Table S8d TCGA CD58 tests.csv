@@ -1,0 +1,5 @@
+Comparison,Mean_Diff,Mean_Diff_CI95,Median_Diff,Median_Diff_CI95,P_TwoSided_MW,P_OneSided_MW
+Altered (n=14) vs No-Del/Mut (n=34),-0.895,-1.322 to -0.456,-0.723,-1.352 to -0.422,0.00089,0.00045
+Altered (n=14) vs Strict Diploid WT (n=33),-0.895,-1.327 to -0.459,-0.702,,0.00108,0.00054
+"Ordinal CNA Dose-Response (All n=48, Spearman rho)",0.544,,,,6e-05,
+"Ordinal CNA Dose-Response (Non-mutated n=45, Spearman rho)",0.52,,,,0.00025,
